@@ -6,7 +6,9 @@ Para implementar este servidor de correo, necesitas tener en cuenta los siguient
 - Un servidor con sistema operativo Linux (por ejemplo, Ubuntu 20.04).
 - Conexión a Internet estable.
 - Acceso con permisos de administrador para instalar y configurar el software.
+
 ## Instalación
+
 La instalación del servidor de correo se realiza en pasos simples, asegurando una configuración básica adecuada.
 
  *Actualizar el sistema*: Abre una terminal y ejecuta el siguiente comando para actualizar tu servidor:
