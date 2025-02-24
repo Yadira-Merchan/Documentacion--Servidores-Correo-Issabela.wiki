@@ -13,7 +13,7 @@ La instalación del servidor de correo se realiza en pasos simples, asegurando u
    ```bash
    sudo apt-get update
    sudo apt-get upgrade
-# Instalar Postfix  
+## Instalar Postfix  
 
 Postfix es el servidor de correo que se encargará de enviar correos electrónicos. Para instalarlo, usa el siguiente comando:  
 
