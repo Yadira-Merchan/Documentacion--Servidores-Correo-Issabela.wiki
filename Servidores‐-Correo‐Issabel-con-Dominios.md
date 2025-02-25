@@ -1,6 +1,6 @@
 [![Captura-de-pantalla-2025-02-24-205304.png](https://i.postimg.cc/prfdKMKW/Captura-de-pantalla-2025-02-24-205304.png)](https://postimg.cc/jnjKr98m)
 
-*Configuración de Servidor de Correo y VoIP con Postfix e Issabel*
+## Configuración de Servidor de Correo y VoIP con Postfix e Issabel
 
 ## Introducción
 Este documento proporciona una guía detallada sobre cómo instalar y configurar un servidor de correo electrónico utilizando Postfix y la implementación de un sistema de VoIP con Issabel. Se explicarán los procedimientos necesarios para garantizar una configuración óptima y segura en el servidor.
