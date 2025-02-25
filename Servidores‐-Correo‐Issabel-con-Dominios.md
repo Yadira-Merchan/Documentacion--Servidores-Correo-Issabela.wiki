@@ -76,3 +76,19 @@ Después de completar la configuración, realice pruebas enviando correos electr
 
 ## Conclusión
 En definitiva, se  ha proporcionado una guía detallada para la instalación y configuración de un servidor de correo electrónico utilizando Postfix, así como la implementación de un sistema de VoIP con Issabel. Se han cubierto los pasos necesarios para garantizar una configuración óptima y segura, incluyendo la actualización del sistema, la instalación de los servicios requeridos y la configuración de los parámetros clave. Después de completar la instalación y configuración, se han realizado pruebas de envío de correos electrónicos y establecimiento de llamadas VoIP para verificar el correcto funcionamiento de ambos servicios, asegurando que el sistema esté listo para su uso en producción. Se recomienda realizar un mantenimiento y monitoreo constante del sistema para garantizar su estabilidad y seguridad a largo plazo, así como documentar detalladamente todos los pasos realizados para facilitar futuras actualizaciones o migraciones.
+
+## Recomendaciones
+* Debemos mantener ambos servicios (Postfix e Issabel) en la misma subred para evitar problemas de conectividad.
+* Se debe habilitar el registro de eventos en Postfix e Issabel para monitorear actividades y mensajes.
+* Se recomienda utilizar herramientas gráficas o interfaces web para gestionar los servicios de manera más eficiente.
+* Sugerible implementar conexiones seguras mediante SSL/TLS en las configuraciones de ambos sistemas.
+* Es recomendable documentar todos los cambios realizados en la configuración para facilitar futuras actualizaciones o migraciones.
+
+## Referencias Bibliográficas
+[1] Postfix. "Postfix: The Definitive Guide." [En línea]. Disponible: https://www.postfix.org/documentation.html. [Accedido: Feb. 25, 2025].
+
+[2] Issabel. "Issabel Documentation." [En línea]. Disponible: https://www.issabel.org/documentation. [Accedido: Feb. 25, 2025].
+
+[3] VoIP. "Voice over IP (VoIP) Technology." [En línea]. Disponible: https://www.voip-info.org/wiki/. [Accedido: Feb. 25, 2025].
+
+[4] Seguridad en servidores de correo. "Best Practices for Email Server Security." [En línea]. Disponible: https://www.emailsecurity.com/best-practices. [Accedido: Feb. 25, 2025].
