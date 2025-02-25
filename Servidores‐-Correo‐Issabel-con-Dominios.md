@@ -1,6 +1,6 @@
 [![Captura-de-pantalla-2025-02-24-205304.png](https://i.postimg.cc/prfdKMKW/Captura-de-pantalla-2025-02-24-205304.png)](https://postimg.cc/jnjKr98m)
 
-# Configuración de Servidor de Correo y VoIP con Postfix e Issabel
+# Configuración y Gestión de Servidores de Correo: Integración de Postfix e Issabel en Sistemas VoIP"
 
 
 ## Introducción
