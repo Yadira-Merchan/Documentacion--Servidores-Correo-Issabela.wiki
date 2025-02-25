@@ -1,4 +1,4 @@
-[![examen-S-O.jpg](https://i.postimg.cc/TPsh69R6/examen-S-O.jpg)](https://postimg.cc/gwvGy3XS)
+[![Captura-de-pantalla-2025-02-24-205304.png](https://i.postimg.cc/prfdKMKW/Captura-de-pantalla-2025-02-24-205304.png)](https://postimg.cc/jnjKr98m)
 
 *Configuración de Servidor de Correo y VoIP con Postfix e Issabel*
 
