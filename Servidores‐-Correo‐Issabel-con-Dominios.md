@@ -16,6 +16,9 @@ Para garantizar compatibilidad y seguridad, se recomienda actualizar el sistema 
 bash
 sudo apt-get update && sudo apt-get upgrade -y
 
+
+Aquí se debe colocar una imagen mostrando la actualización del sistema en la terminal.
+
 ## Instalación de Postfix
 Postfix es un servidor de correo electrónico ampliamente utilizado para el envío y recepción de correos.
 
@@ -59,8 +62,8 @@ Issabel es una plataforma para la gestión de VoIP basada en Asterisk. Para inst
 bash
 wget -O - https://repo.issabel.org/issabel4-netinstall.sh | bash
 
-
-Aquí se debe colocar una imagen del proceso de instalación de Issabel.36
+1. [![Captura-de-pantalla-2025-02-24-185149.png](https://i.postimg.cc/G3qJy0h3/Captura-de-pantalla-2025-02-24-185149.png)](https://postimg.cc/kDRt0pbL)
+Aquí se debe colocar una imagen del proceso de instalación de Issabel.
 
 ## Configuración de Issabel
 Una vez instalado, acceda a la interfaz web de Issabel mediante un navegador en la dirección http://tu-servidor-ip e inicie sesión con las credenciales establecidas.
@@ -69,7 +72,6 @@ Aquí se debe incluir una imagen de la pantalla de inicio de sesión de Issabel.
 
 Desde la interfaz, configure las extensiones de VoIP y los parámetros de red necesarios para su funcionamiento.
 
-![](C:\Users\USUARIO\Pictures\Screenshots\Captura de pantalla 2025-02-06 223655.png)
 Aquí se debe colocar una imagen del panel de configuración de extensiones.
 
 ## Pruebas y Verificación
