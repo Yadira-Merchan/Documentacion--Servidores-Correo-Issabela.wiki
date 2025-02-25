@@ -87,8 +87,8 @@ En definitiva, se  ha proporcionado una guía detallada para la instalación y c
 ## Referencias Bibliográficas
 [1] Postfix. "Postfix: The Definitive Guide." [En línea]. Disponible: https://www.postfix.org/documentation.html. [Accedido: Feb. 25, 2025].
 
-[2] Issabel. "Issabel Documentation." [En línea]. Disponible: https://www.issabel.org/documentation. [Accedido: Feb. 25, 2025].
+[2] "Postfix e Issabel: Configuración y Uso." YouTube, 2023. [En línea]. Disponible: https://youtu.be/4IuNKK2y49s. [Accedido: Feb. 25, 2025].
 
-[3] VoIP. "Voice over IP (VoIP) Technology." [En línea]. Disponible: https://www.voip-info.org/wiki/. [Accedido: Feb. 25, 2025].
+[3] "VoIP: Introducción y Aplicaciones." YouTube, 2023. [En línea]. Disponible: https://youtu.be/hq8kWcpGUvw. [Accedido: Feb. 25, 2025].
 
 [4] Seguridad en servidores de correo. "Best Practices for Email Server Security." [En línea]. Disponible: https://www.emailsecurity.com/best-practices. [Accedido: Feb. 25, 2025].
