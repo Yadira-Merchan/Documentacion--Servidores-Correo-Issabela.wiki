@@ -26,8 +26,6 @@ sudo apt-get install postfix -y
 
 Durante la instalación, se pedirá seleccionar el tipo de configuración del servidor. Se recomienda elegir "Sitio de Internet" y especificar el nombre de dominio adecuado.
 
-Aquí se debe incluir una imagen de la selección del tipo de servidor.
-
 ## Configuración de Postfix
 Una vez instalado, es necesario configurar Postfix para garantizar un funcionamiento correcto.
 
@@ -44,7 +42,7 @@ mynetworks = 127.0.0.0/8
 home_mailbox = Maildir/
 
 
-Guarde y cierre el archivo, luego reinicie Postfix para aplicar los cambios:
+Guardar y cierrar el archivo, luego reinicie Postfix para aplicar los cambios:
 
 bash
 sudo systemctl restart postfix
@@ -56,7 +54,7 @@ Issabel es una plataforma para la gestión de VoIP basada en Asterisk. Para inst
 bash
 wget -O - https://repo.issabel.org/issabel4-netinstall.sh | bash
 
-1. [![Captura-de-pantalla-2025-02-24-185149.png](https://i.postimg.cc/G3qJy0h3/Captura-de-pantalla-2025-02-24-185149.png)](https://postimg.cc/kDRt0pbL)
+ [![Captura-de-pantalla-2025-02-24-185149.png](https://i.postimg.cc/G3qJy0h3/Captura-de-pantalla-2025-02-24-185149.png)](https://postimg.cc/kDRt0pbL)
 
 ## Configuración de Issabel
 Una vez instalado, acceda a la interfaz web de Issabel mediante un navegador en la dirección http://tu-servidor-ip e inicie sesión con las credenciales establecidas.
@@ -73,4 +71,4 @@ Después de completar la configuración, realice pruebas enviando correos electr
 [![Captura-de-pantalla-2025-02-24-185050.png](https://i.postimg.cc/pT0hpHQg/Captura-de-pantalla-2025-02-24-185050.png)](https://postimg.cc/gXZkT1TD)
 
 ## Conclusión
-Con esta guía, se ha implementado un servidor de correo utilizando Postfix y una solución de VoIP con Issabel. Es recomendable realizar pruebas periódicas y monitorear el sistema para garantizar su estabilidad y seguridad.
+En definitiva, se  ha proporcionado una guía detallada para la instalación y configuración de un servidor de correo electrónico utilizando Postfix, así como la implementación de un sistema de VoIP con Issabel. Se han cubierto los pasos necesarios para garantizar una configuración óptima y segura, incluyendo la actualización del sistema, la instalación de los servicios requeridos y la configuración de los parámetros clave. Después de completar la instalación y configuración, se han realizado pruebas de envío de correos electrónicos y establecimiento de llamadas VoIP para verificar el correcto funcionamiento de ambos servicios, asegurando que el sistema esté listo para su uso en producción. Se recomienda realizar un mantenimiento y monitoreo constante del sistema para garantizar su estabilidad y seguridad a largo plazo, así como documentar detalladamente todos los pasos realizados para facilitar futuras actualizaciones o migraciones.
