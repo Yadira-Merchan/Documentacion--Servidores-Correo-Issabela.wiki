@@ -1,3 +1,5 @@
+[![examen-S-O.jpg](https://i.postimg.cc/TPsh69R6/examen-S-O.jpg)](https://postimg.cc/gwvGy3XS)
+
 *Configuración de Servidor de Correo y VoIP con Postfix e Issabel*
 
 ## Introducción
