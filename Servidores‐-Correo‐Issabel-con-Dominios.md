@@ -62,6 +62,7 @@ Una vez instalado, acceda a la interfaz web de Issabel mediante un navegador en 
 [![Captura-de-pantalla-2025-02-24-185012.png](https://i.postimg.cc/NfKT25zb/Captura-de-pantalla-2025-02-24-185012.png)](https://postimg.cc/KRy4dvFg)
 
 Desde la interfaz, configure las extensiones de VoIP y los parámetros de red necesarios para su funcionamiento.
+
 [![Captura-de-pantalla-2025-02-24-185032.png](https://i.postimg.cc/43QhRtY4/Captura-de-pantalla-2025-02-24-185032.png)](https://postimg.cc/Jythbs3S)
 
 
